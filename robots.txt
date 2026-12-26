@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rennes.atlas-artisans.com/sitemap.xml
